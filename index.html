@@ -201,7 +201,6 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offse
   <button class="tl t2" data-open="join"><div><b>후원 · 부스<br>안내</b><span>등급 · 가격 보기</span></div></button>
   <button class="tl t3" data-open="venue"><span class="ar">↗</span><div><small>CLOUD 11</small><b>VENUE</b></div><span>행사장 보기</span></button>
   <button class="tl t4" data-open="why"><span class="ar">↗</span><div><small>후원사 혜택</small><b>현장 판매<br>인플루언서<br>태국 진출</b></div></button>
-  <button class="tl t5" data-open="about"><span class="ar">↗</span><div class="t5i"><small>주최 · 주관사 소개</small><b>PIKI THAI</b><span>2018년부터 태국 현장에서 K-컬처를 만드는 회사</span></div><div class="t5n"><em>3,000+</em><small>오디션 참가</small></div></button>
 </div>
 
 <style>
@@ -330,6 +329,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offse
 .t5n{margin-left:auto;text-align:right;padding-right:16px}
 .t5n em{display:block;font:400 30px/1 Anton,sans-serif;font-style:normal;color:#1B1414}
 .t5n small{color:#444!important;font-size:11px}
+.pkl{color:#E1081E;font-weight:900;font-size:14px;text-decoration:underline;text-underline-offset:3px}
 .ab-h{position:relative;border-radius:18px;padding:70px 16px 16px;background:#000 center/cover;color:#fff;overflow:hidden}
 .ab-h::before{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,20,64,.1),rgba(11,20,64,.92))}
 .ab-h>*{position:relative;display:block}
@@ -451,7 +451,7 @@ const V={
   <div class="ct2 org"><span class="ctl">ORGANIZING COMMITTEE</span><b>K-Vibe Festa 2027 조직위원회</b>${cp('office@kvibefesta.com','office@kvibefesta.com')}<div class="ln"><a href="https://kvibefesta.com">kvibefesta.com</a><button class="cp" data-c="kvibefesta.com">복사</button></div></div>
   <div class="ct2 kr"><span class="ctl">KOREA · 한국 문의</span><a class="call" href="tel:+821075235541">+82 10 7523 5541</a>${cp('ghd1224','카카오톡 ID · ghd1224')}${cp('smonytime@naver.com','smonytime@naver.com')}</div>
   <div class="ct2 thc"><span class="ctl">THAILAND · 태국 문의</span><a class="call" href="tel:+66840841300">+66 84 084 1300</a></div>
-  <p class="nt">주최 · 주관: K-Vibe Festa 2027 조직위원회 · PIKI THAI<br>음악: Pixabay · JonasBlakewood</p>`]
+  <p class="nt">주최 · 주관: K-Vibe Festa 2027 조직위원회 · <a href="#" data-open="about" class="pkl">PIKI THAI ↗</a><br>음악: Pixabay · JonasBlakewood</p>`]
 };
 const sh=document.getElementById('sh'),pn=document.getElementById('pn'),toast=document.getElementById('toast');
 let last=null;
