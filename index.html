@@ -258,6 +258,32 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offse
 .sv{background:linear-gradient(135deg,#F7F7F7,#D9DCE1 60%,#B9BEC6)}
 .bz{background:linear-gradient(135deg,#F6D9BC,#D9965C 60%,#A9672F)}
 
+
+.pg2{position:relative;height:170px;border-radius:18px;background:#000 center/cover;overflow:hidden;margin-bottom:10px;display:flex;flex-direction:column;justify-content:space-between;padding:12px 14px;color:#fff;box-shadow:0 8px 20px rgba(0,0,0,.18)}
+.pg2.hero2{height:230px}
+.pg2::before{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,20,64,.15) 0%,rgba(11,20,64,0) 35%,rgba(11,20,64,.9) 100%)}
+.pg2:nth-child(odd)::before{background:linear-gradient(180deg,rgba(142,6,32,.2) 0%,rgba(0,0,0,0) 35%,rgba(120,4,24,.92) 100%)}
+.pg2>*{position:relative}
+.pgt{display:flex;justify-content:space-between;align-items:center}
+.pgn{font:400 30px/1 Anton,sans-serif;color:#fff;text-shadow:0 2px 8px rgba(0,0,0,.4);-webkit-text-stroke:1px rgba(0,0,0,.2)}
+.pgb{background:#F2C46B;color:#1B1414;font-size:12px;font-weight:900;padding:4px 10px;border-radius:12px}
+.pgd{display:inline-block;background:rgba(255,255,255,.2);backdrop-filter:blur(4px);border:1px solid rgba(255,255,255,.35);font-size:12px;font-weight:700;padding:3px 9px;border-radius:10px;margin-bottom:6px}
+.pgx b{display:block;font-size:20px;font-weight:900;line-height:1.25;text-shadow:0 2px 8px rgba(0,0,0,.4)}
+.pg2.hero2 .pgx b{font-size:23px}
+.pgs{font-size:13px;opacity:.9}
+.vn2{background:#fff;border-radius:18px;overflow:hidden;margin-bottom:12px;box-shadow:0 8px 20px rgba(0,0,0,.12)}
+.vp{position:relative;height:170px;background:center/cover}
+.vp::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.35),rgba(0,0,0,0) 40%,rgba(0,0,0,.55))}
+.vp>*{position:relative;z-index:1}
+.ve{position:absolute;left:14px;top:12px;font:400 15px Anton,sans-serif;letter-spacing:2px;color:#fff}
+.vcap{position:absolute;right:14px;bottom:10px;text-align:right;color:#fff}
+.vcap em{display:block;font:400 44px/1 Anton,sans-serif;font-style:normal;color:#F2C46B;text-shadow:0 2px 10px rgba(0,0,0,.5)}
+.vcap small{font-size:12px;font-weight:700}
+.vb{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:12px 14px;flex-wrap:wrap}
+.vb b{font-size:17px}
+.vb div{display:flex;gap:5px;flex-wrap:wrap}
+.vb span{font-size:12px;font-weight:700;background:#F6EBD6;color:#8E0620;padding:4px 9px;border-radius:10px}
+
 .wg{display:grid;gap:10px}
 .wc{position:relative;display:grid;grid-template-columns:54px 1fr;gap:12px;align-items:center;border-radius:16px;padding:14px;overflow:hidden;color:#fff;box-shadow:0 6px 16px rgba(0,0,0,.14)}
 .wc::after{content:'';position:absolute;right:-30px;top:-30px;width:110px;height:110px;border-radius:50%;background:rgba(255,255,255,.12)}
@@ -315,11 +341,11 @@ const T=[
  {t:'브론즈',e:'BRONZE',p:'500만',u:'원',n:'30개사',c:'bz',b:['홍보관','통역 상담 테이블']}];
 const cp=(t,l)=>`<div class="ln"><span>${l}</span><button class="cp" data-c="${t}">복사</button></div>`;
 const V={
- prog:['5개 메인 프로그램',P.map(p=>`<div class="pt" style="background-image:url(${p[0]})">${p[4]?`<em>${p[4]}</em>`:''}<small>${p[1]}</small><b>${p[2]}</b><span>${p[3]}</span></div>`).join('')+'<p class="nt">※ 사진은 행사 이미지입니다. 현지 사정에 따라 일정 · 장소 · 출연진은 바뀔 수 있습니다.</p>'],
+ prog:['5개 메인 프로그램','<p class="jl">2월 22일 – 28일 · 방콕 Cloud 11</p>'+P.map((p,i)=>`<div class="pg2${i===0?' hero2':''}" style="background-image:url(${p[0]})"><div class="pgt"><span class="pgn">0${i+1}</span>${p[4]?`<span class="pgb">${p[4]}</span>`:''}</div><div class="pgx"><span class="pgd">${p[1]}</span><b>${p[2]}</b><span class="pgs">${p[3]}</span></div></div>`).join('')+'<p class="nt">※ 사진은 행사 이미지입니다. 현지 사정에 따라 일정 · 장소 · 출연진은 바뀔 수 있습니다.</p>'],
  join:['후원 · 부스 안내','<p class="jl">3일 행사 기준 · 6개 등급</p><div class="tg">'+T.map((t,i)=>`<div class="tc ${t.c}${i<3?' lgc':''}"><div class="th"><span class="te">${t.e}</span>${t.neg?'<span class="ng">협의 가능</span>':''}</div><b class="tn">${t.t}</b><div class="tp"><em>${t.p}</em>${t.u}</div><span class="tq">${t.n} 모집</span><ul>${t.b.map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('')+'</div>'+
   '<div class="ps"><span class="pse">K-VIBE PASS</span><b>로고가 아니라 행동을 삽니다</b><p>QR 하나로 쓰는 디지털 패스 — 몇 명이 무엇을 했는지 숫자로 받습니다.</p><div class="pc2"><span>브랜드 미션</span><span>부스 포인트 2배</span><span>상담 예약</span><span>쿠폰 미션</span><span>결과 보고서</span></div></div><p class="nt">※ 부가세 별도. 모집 수와 혜택은 (안)이며 협의로 조정할 수 있습니다.</p>'],
   
- venue:['행사장 · Cloud 11 방콕',[['v_hall.jpg','Cloud 11 Hall','3,200명 (스탠딩) · 공연 · 휴먼올림픽 · 전시'],['v_sky.jpg','스카이파크 (야외)','5,000명 · 야외 행사 · 부스'],['v_box.jpg','오픈박스','500석 · 세미나 · 기업 서밋 · DJ 쇼']].map(v=>`<div class="vc"><div style="background-image:url(${v[0]})"></div><p><b>${v[1]}</b>${v[2]}</p></div>`).join('')],
+ venue:['행사장 · Cloud 11 방콕','<p class="jl">방콕의 새 랜드마크 · 실내와 야외 3개 공간</p>'+[['v_hall.jpg','CLOUD 11 HALL','메인 홀','3,200','명 · 스탠딩',['K-POP 공연','휴먼올림픽','전시']],['v_sky.jpg','SKYPARK','스카이파크 (야외)','5,000','명 수용',['야외 행사','부스']],['v_box.jpg','OPEN BOX','오픈박스','500','석',['세미나','기업 서밋','DJ 쇼']]].map(v=>`<div class="vn2"><div class="vp" style="background-image:url(${v[0]})"><span class="ve">${v[1]}</span><div class="vcap"><em>${v[3]}</em><small>${v[4]}</small></div></div><div class="vb"><b>${v[2]}</b><div>${v[5].map(x=>`<span>${x}</span>`).join('')}</div></div></div>`).join('')],
  why:['후원사가 얻는 4가지','<p class="jl">로고만 거는 후원이 아니라, 매출과 고객을 가져가는 축제</p><div class="wg"><div class="wc w1"><div class="wi2"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M4 6h3l3 12h10l2-8H8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="11" cy="21" r="1.6" fill="currentColor"/><circle cx="19" cy="21" r="1.6" fill="currentColor"/></svg></div><div class="wt"><span class="wn">01 · SELL</span><b>현장 판매</b><span class="wd">행사 3일 동안 부스와 라이브커머스로 바로 팔아요</span></div></div><div class="wc w2"><div class="wi2"><svg viewBox="0 0 24 24" width="26" height="26"><rect x="3" y="6" width="13" height="12" rx="2.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M16 10l5-3v10l-5-3z" fill="currentColor"/><circle cx="7.5" cy="9.5" r="1.4" fill="currentColor"/></svg></div><div class="wt"><span class="wn">02 · BUZZ</span><b>인플루언서 홍보</b><span class="wd">한 · 태 · 베 인플루언서 숏폼으로 행사 전부터 알려요</span></div></div><div class="wc w3"><div class="wi2"><svg viewBox="0 0 24 24" width="26" height="26"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18" fill="none" stroke="currentColor" stroke-width="2"/></svg></div><div class="wt"><span class="wn">03 · EXPAND</span><b>태국 진출 상담</b><span class="wd">현지 유통사 연결 · FDA 등록 · 통관 상담 · 1:1 비즈니스 미팅</span></div></div><div class="wc w4"><div class="wi2"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M3 12V4h8l10 10-8 8z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><circle cx="7.5" cy="8.5" r="1.8" fill="currentColor"/></svg></div><div class="wt"><span class="wn">04 · NAME</span><b>프로그램 네이밍</b><span class="wd">휴먼올림픽 · K-POP 콘서트 등 인기 프로그램에 브랜드 이름</span></div></div></div><div class="wb"><b>12만 명</b><span>축제 기간 예상 방문객 (목표)</span></div>'],
  install:['휴대폰에 설치하기',`<div class="wy"><b>아이폰 (사파리)</b><span>1. 이 페이지를 사파리로 열어요.<br>2. 아래쪽 가운데 <strong>공유 버튼(□↑)</strong>을 눌러요.<br>3. <strong>홈 화면에 추가</strong>를 누르고 오른쪽 위 <strong>추가</strong>를 눌러요.</span></div>
   <div class="wy"><b>안드로이드 (크롬 · 삼성 인터넷)</b><span>1. 이 페이지를 크롬으로 열어요.<br>2. 오른쪽 위 <strong>점 3개(⋮)</strong>를 눌러요.<br>3. <strong>홈 화면에 추가</strong> → <strong>추가</strong>를 눌러요.</span></div>
