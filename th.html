@@ -75,7 +75,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offse
 @keyframes glow{50%{box-shadow:0 0 0 6px rgba(255,241,194,.15),0 6px 18px rgba(242,196,107,.6)}}
 
 </style>
-<div class="lnr"><nav class="lng" aria-label="Language"><a href="./" hreflang="ko">KO</a><a href="en.html" hreflang="en">EN</a><a href="th.html" hreflang="th" class="on">TH</a><a href="vi.html" hreflang="vi">VI</a></nav></div><div class="top"><span class="ed"><b>ครั้งที่ 3</b><span>BANGKOK<br>กรุงเทพฯ</span></span></div>
+<div class="lnr"><span class="vct" id="vc" hidden>ยอดเข้าชม <b id="vn">0</b></span><nav class="lng" aria-label="Language"><a href="./" hreflang="ko">KO</a><a href="en.html" hreflang="en">EN</a><a href="th.html" hreflang="th" class="on">TH</a><a href="vi.html" hreflang="vi">VI</a></nav></div><div class="top"><span class="ed"><b>ครั้งที่ 3</b><span>BANGKOK<br>กรุงเทพฯ</span></span></div>
 <div class="ttl"><h1 class="big" aria-label="K-VIBE">K-VIBE</h1><p class="big2"><span>FESTA 2027</span></p><div id="spk" aria-hidden="true"></div></div>
 <div class="sub"><p>ผู้คนมาพบกัน<br>วัฒนธรรมเชื่อมโยง<br><em>และธุรกิจเกิดขึ้นจริง</em></p><div class="sb2"><a class="sbtn s1" href="#" data-open="install"><svg viewBox="0 0 24 24" width="18" height="18"><rect x="6" y="2.5" width="12" height="19" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7v7m-3-3 3 3 3-3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>ติดตั้งบนมือถือ<small>APP</small></span></a><a class="sbtn s2" href="#" data-open="contact"><svg viewBox="0 0 24 24" width="18" height="18"><path d="M4 5h16v11H9l-5 4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="9" cy="10.5" r="1.2" fill="currentColor"/><circle cx="12.5" cy="10.5" r="1.2" fill="currentColor"/><circle cx="16" cy="10.5" r="1.2" fill="currentColor"/></svg><span>ติดต่อเรา<small>CONTACT</small></span></a></div></div>
 
@@ -232,7 +232,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offse
   <div class="mx"><h3>ผู้เข้าชมที่คาดการณ์</h3><p class="mxn">120K<small></small></p><p class="mxs">ผู้เข้าชมตลอดช่วงเทศกาล</p></div>
   <a class="qr" href="https://kvibefesta.com" target="_blank" rel="noopener"><div id="qrc"></div><b>kvibefesta.com ↗</b></a>
 </div>
-<p class="vcb" id="vc" hidden>👀 มีผู้เข้าชมแล้ว <b id="vn">0</b> คน</p><div class="ft">BANGKOK · CLOUD 11 · K-CULTURE &amp; BUSINESS</div>
+<div class="ft">BANGKOK · CLOUD 11 · K-CULTURE &amp; BUSINESS</div>
 </main>
 
 <style>
@@ -520,6 +520,13 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 .vcb{margin:0;background:var(--cream);color:#6b5a4a;text-align:center;font-size:11.5px;font-weight:700;padding:0 16px 12px}
 .vcb[hidden]{display:none}
 .vcb b{font:400 13px Anton,sans-serif;color:#E1081E;margin:0 2px}
+
+.lnr{justify-content:space-between!important;align-items:center}
+.lnr .lng{margin-left:auto}
+.vct{display:inline-flex;align-items:center;gap:5px;background:rgba(0,0,0,.22);border:1px solid rgba(255,255,255,.28);border-radius:10px;padding:0 9px;height:28px;box-sizing:border-box;color:#fff;font:800 11.5px/1 'Noto Sans KR',sans-serif;white-space:nowrap}
+.vct[hidden]{display:none}
+.vct b{font:400 13px/1 Anton,sans-serif;color:#F2C46B;letter-spacing:.5px}
+.lng{height:28px;box-sizing:border-box;align-items:center}
 </style>
 <div class="sh" id="sh" role="dialog" aria-modal="true"><div class="pn" id="pn"></div></div>
 <div class="toast" id="toast">คัดลอกแล้ว</div>
