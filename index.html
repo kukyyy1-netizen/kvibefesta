@@ -211,7 +211,8 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offse
 .mx div{display:grid;grid-template-columns:1fr 1fr;gap:6px}
 .mx button{background:#1F4A33;border:2px solid var(--gold);color:#fff;border-radius:6px;padding:10px 4px;font-weight:900;font-size:13px;cursor:pointer;line-height:1.35}
 .mx button b{display:block;font:400 17px Anton,sans-serif;color:var(--gold)}
-.qr{background:#0D0B0B;color:#fff;border-radius:10px;padding:12px;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px}
+.qr:hover{transform:translateY(-2px)}
+.qr{text-decoration:none;cursor:pointer;transition:transform .15s;background:#0D0B0B;color:#fff;border-radius:10px;padding:12px;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px}
 .qr #qrc{background:#fff;padding:6px;border-radius:6px;width:92px;height:92px}
 .qr #qrc img,.qr #qrc canvas{width:80px!important;height:80px!important}
 .qr b{font-size:14px}.qr span{font-size:12px;color:#ccc}
@@ -219,7 +220,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offse
 </style>
 <div class="low">
   <div class="mx"><h3>예상 방문</h3><p class="mxn">12<small>만 명</small></p><p class="mxs">축제 기간 예상 방문객</p></div>
-  <div class="qr"><div id="qrc"></div><b>kvibefesta.com</b><span>찍고 바로 홈페이지</span></div>
+  <a class="qr" href="https://kvibefesta.com" target="_blank" rel="noopener"><div id="qrc"></div><b>kvibefesta.com ↗</b><span>클릭하면 홈페이지로 이동</span></a>
 </div>
 <div class="ft">BANGKOK · CLOUD 11 · K-CULTURE &amp; BUSINESS</div>
 </main>
