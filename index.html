@@ -201,6 +201,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offse
   <button class="tl t2" data-open="join"><div><b>후원 · 부스<br>안내</b><span>등급 · 가격 보기</span></div></button>
   <button class="tl t3" data-open="venue"><span class="ar">↗</span><div><small>CLOUD 11</small><b>VENUE</b></div><span>행사장 보기</span></button>
   <button class="tl t4" data-open="why"><span class="ar">↗</span><div><small>후원사 혜택</small><b>현장 판매<br>인플루언서<br>태국 진출</b></div></button>
+  <button class="tl t5" data-open="about"><span class="ar">↗</span><div class="t5i"><small>주최 · 주관사 소개</small><b>PIKI THAI</b><span>2018년부터 태국 현장에서 K-컬처를 만드는 회사</span></div><div class="t5n"><em>3,000+</em><small>오디션 참가</small></div></button>
 </div>
 
 <style>
@@ -320,6 +321,50 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offse
 .call{display:flex;align-items:center;justify-content:center;gap:8px;margin:8px 0 4px;min-height:50px;border-radius:12px;background:linear-gradient(135deg,#E1081E,#8E0620);color:#fff;text-decoration:none;font:400 22px Anton,sans-serif;letter-spacing:1px}
 .thc .call{background:linear-gradient(135deg,#1A2A72,#0B1440)}
 .call::before{content:'☎';font-size:18px}
+
+.t5{grid-column:1/-1;background:linear-gradient(120deg,#FFF8EA,#F6EBD6);color:#1B1414;border:2px solid #1B1414;box-shadow:4px 4px 0 #1B1414;min-height:110px;flex-direction:row!important;align-items:center;gap:10px}
+.t5 small{color:#8E0620}
+.t5 .ar{color:#D20F38}
+.t5 .t5i b{font:400 38px/1 Anton,sans-serif;letter-spacing:1px;display:block;margin:2px 0;color:#E1081E}
+.t5 .t5i span{font-size:12.5px;color:#444}
+.t5n{margin-left:auto;text-align:right;padding-right:16px}
+.t5n em{display:block;font:400 30px/1 Anton,sans-serif;font-style:normal;color:#1B1414}
+.t5n small{color:#444!important;font-size:11px}
+.ab-h{position:relative;border-radius:18px;padding:70px 16px 16px;background:#000 center/cover;color:#fff;overflow:hidden}
+.ab-h::before{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,20,64,.1),rgba(11,20,64,.92))}
+.ab-h>*{position:relative;display:block}
+.ab-h b{font-size:22px;line-height:1.3;margin:4px 0}
+.ab-h>span:last-child{font-size:13px;opacity:.85}
+.ab-p{font-size:14.5px;line-height:1.65;margin:12px 2px}
+.ab-n{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.ab-n div{background:#1B1414;color:#fff;border-radius:12px;padding:10px 4px;text-align:center}
+.ab-n em{display:block;font:400 21px/1.1 Anton,sans-serif;font-style:normal;color:#F2C46B}
+.ab-n small{font-size:11px}
+.ab-mv{display:grid;gap:6px;margin-top:10px}
+.ab-mv div{background:#fff;border-radius:12px;padding:10px 14px;border-left:5px solid #D20F38}
+.ab-mv span{font:400 11px Anton,sans-serif;letter-spacing:2px;color:#D20F38}
+.ab-mv b{display:block;font-size:15px}
+.ab-t{font:900 17px 'Noto Sans KR',sans-serif;margin:18px 0 8px}
+.ab-b{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.ab-b div{border-radius:14px;padding:12px;color:#fff}
+.ab-b .b1{background:linear-gradient(135deg,#E1081E,#8E0620)}.ab-b .b2{background:linear-gradient(135deg,#1A2A72,#0B1440)}.ab-b .b3{background:linear-gradient(135deg,#1F4A33,#0E2A1C)}.ab-b .b4{background:linear-gradient(135deg,#F2C46B,#C9922F);color:#1B1414}
+.ab-b span{font:400 10.5px Anton,sans-serif;letter-spacing:1.5px;opacity:.8}
+.ab-b b{display:block;font-size:15px;margin:2px 0}
+.ab-b small{font-size:11.5px;opacity:.9;line-height:1.4;display:block}
+.ab-g{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.ab-g figure{margin:0;height:120px;border-radius:12px;background:center/cover;position:relative;overflow:hidden}
+.ab-g figcaption{position:absolute;left:0;right:0;bottom:0;padding:16px 8px 6px;font-size:11.5px;font-weight:700;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.75))}
+.ab-tl{position:relative;padding-left:14px;border-left:3px solid #D20F38;display:grid;gap:8px}
+.ab-tl div{position:relative;background:#fff;border-radius:10px;padding:8px 12px}
+.ab-tl div::before{content:'';position:absolute;left:-22px;top:12px;width:11px;height:11px;border-radius:50%;background:#F2C46B;border:2px solid #D20F38}
+.ab-tl em{font:400 16px Anton,sans-serif;font-style:normal;color:#D20F38;margin-right:8px}
+.ab-tl span{font-size:13px}
+.ab-aw{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.ab-aw div{background:linear-gradient(135deg,#FFF1C2,#F2C46B);border-radius:12px;padding:12px;text-align:center}
+.ab-aw em{font:400 13px Anton,sans-serif;font-style:normal;color:#8E0620}
+.ab-aw b{display:block;font-size:14px;margin:2px 0}.ab-aw small{font-size:11.5px}
+.ab-pt{display:flex;flex-wrap:wrap;gap:6px}
+.ab-pt span{background:#1B1414;color:#F2C46B;font-size:12.5px;font-weight:700;padding:6px 11px;border-radius:14px}
 .wg{display:grid;gap:10px}
 .wc{position:relative;display:grid;grid-template-columns:54px 1fr;gap:12px;align-items:center;border-radius:16px;padding:14px;overflow:hidden;color:#fff;box-shadow:0 6px 16px rgba(0,0,0,.14)}
 .wc::after{content:'';position:absolute;right:-30px;top:-30px;width:110px;height:110px;border-radius:50%;background:rgba(255,255,255,.12)}
@@ -377,6 +422,21 @@ const T=[
  {t:'브론즈',e:'BRONZE',p:'500만',u:'원',n:'30개사',c:'bz',b:['홍보관','통역 상담 테이블']}];
 const cp=(t,l)=>`<div class="ln"><span>${l}</span><button class="cp" data-c="${t}">복사</button></div>`;
 const V={
+ about:['<span style="color:#E1081E">PIKI THAI</span> 회사 소개',`<div class="ab-h" style="background-image:url(pk2.jpg)"><span class="ctl" style="color:#F2C46B">COMPANY PROFILE</span><b>한국과 태국을 잇는<br>K-컬처 · 비즈니스 플랫폼</b><span>엔터테인먼트 · 교육 · 유통 · 기술 수출</span></div>
+  <p class="ab-p">태국 현지에서 K-Pop 오디션과 문화 행사를 직접 운영하며, 한국 기업 · 기관 · 학교가 태국으로 들어오는 길을 함께 여는 회사입니다.</p>
+  <div class="ab-n"><div><em>2018</em><small>태국 오디션 시작</small></div><div><em>3,000+</em><small>오디션 참가자</small></div><div><em>500+</em><small>참가 팀</small></div><div><em>190+</em><small>언론 보도</small></div></div>
+  <div class="ab-mv"><div><span>MISSION</span><b>문화로 사람을 모으고 비즈니스로 잇는다</b></div><div><span>VISION</span><b>한국 · 태국 · 아시아를 잇는 K-컬처 플랫폼</b></div><div><span>VALUE</span><b>현장 · 신뢰 · 성과</b></div></div>
+  <h3 class="ab-t">네 가지 사업</h3>
+  <div class="ab-b"><div class="b1"><span>ENTERTAINMENT</span><b>K-Pop 오디션 · 공연</b><small>T2K 오디션 · 팬콘서트 · 페스티벌 · 인플루언서</small></div><div class="b2"><span>EDUCATION</span><b>교육 · 교류</b><small>학교 Korean Day · 한국 연수 · 유학 상담</small></div><div class="b3"><span>DISTRIBUTION</span><b>유통 · 기업 진출</b><small>현지 유통 · FDA 인증 · 바이어 매칭 · 라이브커머스</small></div><div class="b4"><span>K-TECH</span><b>기술 수출 · 정부 연계</b><small>기업 · 기술 세미나 · 중기부 · KAIA 사업</small></div></div>
+  <h3 class="ab-t">사진으로 보는 PIKI THAI</h3>
+  <div class="ab-g"><figure style="background-image:url(pk1.jpg)"><figcaption>T2K 오디션 · 태국 쇼핑몰 무대</figcaption></figure><figure style="background-image:url(pk3.jpg)"><figcaption>태국 학교 Korean Day</figcaption></figure><figure style="background-image:url(pk4.jpg)"><figcaption>한국 K-POP 연수</figcaption></figure><figure style="background-image:url(pk5.jpg)"><figcaption>WSCE 2026 부산</figcaption></figure></div>
+  <h3 class="ab-t">연혁</h3>
+  <div class="ab-tl">${[['2018','태국 T2K 글로벌 오디션 3회 (파타야 · 라용 · 치앙마이)'],['2019','강남국제음악제 오페라 · 홍대야 놀자 · 여수 · 상하이 메가바운스'],['2020~21','뮤지컬 B-SCHOOL · 베이징 동계올림픽 콘텐츠 · 방콕 제4회 T2K'],['2022~23','한국예술학교 K-POP 연수 · 파타야 Korean Day'],['2024~26','T2K 라이징스타 서바이벌 오디션 · 태국 전역 · WSCE 2026 부산'],['2027','제3회 K-Vibe Festa 2027 · 제39회 국제휴먼올림픽 태국 챔피언십 (예정)']].map(t=>`<div><em>${t[0]}</em><span>${t[1]}</span></div>`).join('')}</div>
+  <h3 class="ab-t">수상 · 선정</h3>
+  <div class="ab-aw"><div><em>2023.03</em><b>자랑스러운 한국인 대상</b><small>글로벌 한국 문화산업</small></div><div><em>2025.11</em><b>한-아세안 파트너스데이</b><small>태국 대표기업 선정</small></div></div>
+  <h3 class="ab-t">함께하는 파트너</h3>
+  <div class="ab-pt">${['Cloud 11 (MQDC)','국제휴머니티총연맹','True OTT','한국 대학 11곳','성형외과 50곳','중기부 · 기보','국토부 KAIA','태국 수린주정부'].map(x=>`<span>${x}</span>`).join('')}</div>
+  <p class="nt">PIKI THAI CO., LTD. · 대표 박주현 · thailandpiki@gmail.com</p>`],
  prog:['5개 메인 프로그램','<p class="jl">2월 22일 – 28일 · 방콕 Cloud 11</p>'+P.map((p,i)=>`<div class="pg2${i===0?' hero2':''}" style="background-image:url(${p[0]})"><div class="pgt"><span class="pgn">0${i+1}</span>${p[4]?`<span class="pgb">${p[4]}</span>`:''}</div><div class="pgx"><span class="pgd">${p[1]}</span><b>${p[2]}</b><span class="pgs">${p[3]}</span></div></div>`).join('')+'<p class="nt">※ 사진은 행사 이미지입니다. 현지 사정에 따라 일정 · 장소 · 출연진은 바뀔 수 있습니다.</p>'],
  join:['후원 · 부스 안내','<p class="jl">3일 행사 기준 · 6개 등급</p><div class="tg">'+T.map((t,i)=>`<div class="tc ${t.c}${i<3?' lgc':''}"><div class="th"><span class="te">${t.e}</span>${t.neg?'<span class="ng">협의 가능</span>':''}</div><b class="tn">${t.t}</b><div class="tp"><em>${t.p}</em>${t.u}</div><span class="tq">${t.n} 모집</span><ul>${t.b.map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('')+'</div>'+
   '<div class="ps"><span class="pse">K-VIBE PASS</span><b>로고가 아니라 행동을 삽니다</b><p>QR 하나로 쓰는 디지털 패스 — 몇 명이 무엇을 했는지 숫자로 받습니다.</p><div class="pc2"><span>브랜드 미션</span><span>부스 포인트 2배</span><span>상담 예약</span><span>쿠폰 미션</span><span>결과 보고서</span></div></div><p class="nt">※ 부가세 별도. 모집 수와 혜택은 (안)이며 협의로 조정할 수 있습니다.</p>'],
