@@ -435,7 +435,7 @@ const V={
   <h3 class="ab-t">수상 · 선정</h3>
   <div class="ab-aw"><div><em>2023.03</em><b>자랑스러운 한국인 대상</b><small>글로벌 한국 문화산업</small></div><div><em>2025.11</em><b>한-아세안 파트너스데이</b><small>태국 대표기업 선정</small></div></div>
   <h3 class="ab-t">함께하는 파트너</h3>
-  <div class="ab-pt">${['Cloud 11 (MQDC)','국제휴머니티총연맹','True OTT','한국 대학 11곳','성형외과 50곳','중기부 · 기보','국토부 KAIA','태국 수린주정부'].map(x=>`<span>${x}</span>`).join('')}</div>
+  <div class="ab-pt">${['Cloud 11 (MQDC)','국제휴머니티총연맹','(사)국제미용건강총연합회','리셋랩스 (RESET LABS)','True OTT','태국 수린주정부'].map(x=>`<span>${x}</span>`).join('')}</div>
   <p class="nt">PIKI THAI CO., LTD. · 대표 박주현 · thailandpiki@gmail.com</p>`],
  prog:['5개 메인 프로그램','<p class="jl">2월 22일 – 28일 · 방콕 Cloud 11</p>'+P.map((p,i)=>`<div class="pg2${i===0?' hero2':''}" style="background-image:url(${p[0]})"><div class="pgt"><span class="pgn">0${i+1}</span>${p[4]?`<span class="pgb">${p[4]}</span>`:''}</div><div class="pgx"><span class="pgd">${p[1]}</span><b>${p[2]}</b><span class="pgs">${p[3]}</span></div></div>`).join('')+'<p class="nt">※ 사진은 행사 이미지입니다. 현지 사정에 따라 일정 · 장소 · 출연진은 바뀔 수 있습니다.</p>'],
  join:['후원 · 부스 안내','<p class="jl">3일 행사 기준 · 6개 등급</p><div class="tg">'+T.map((t,i)=>`<div class="tc ${t.c}${i<3?' lgc':''}"><div class="th"><span class="te">${t.e}</span>${t.neg?'<span class="ng">협의 가능</span>':''}</div><b class="tn">${t.t}</b><div class="tp"><em>${t.p}</em>${t.u}</div><span class="tq">${t.n} 모집</span><ul>${t.b.map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('')+'</div>'+
