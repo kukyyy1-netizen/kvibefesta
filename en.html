@@ -75,7 +75,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offse
 @keyframes glow{50%{box-shadow:0 0 0 6px rgba(255,241,194,.15),0 6px 18px rgba(242,196,107,.6)}}
 
 </style>
-<div class="lnr"><nav class="lng" aria-label="Language"><a href="./" hreflang="ko">KO</a><a href="en.html" hreflang="en" class="on">EN</a><a href="th.html" hreflang="th">TH</a><a href="vi.html" hreflang="vi">VI</a></nav></div><div class="top"><span class="ed"><b>3rd</b><span>BANGKOK<br>THAILAND</span></span><div class="tr"><span class="chip" id="vc" hidden>Views <b id="vn">0</b></span></div></div>
+<div class="lnr"><nav class="lng" aria-label="Language"><a href="./" hreflang="ko">KO</a><a href="en.html" hreflang="en" class="on">EN</a><a href="th.html" hreflang="th">TH</a><a href="vi.html" hreflang="vi">VI</a></nav></div><div class="top"><span class="ed"><b>3rd</b><span>BANGKOK<br>THAILAND</span></span></div>
 <div class="ttl"><h1 class="big" aria-label="K-VIBE">K-VIBE</h1><p class="big2"><span>FESTA 2027</span></p><div id="spk" aria-hidden="true"></div></div>
 <div class="sub"><p>People move,<br>cultures connect,<br><em>business happens.</em></p><div class="sb2"><a class="sbtn s1" href="#" data-open="install"><svg viewBox="0 0 24 24" width="18" height="18"><rect x="6" y="2.5" width="12" height="19" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7v7m-3-3 3 3 3-3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Install<small>APP</small></span></a><a class="sbtn s2" href="#" data-open="contact"><svg viewBox="0 0 24 24" width="18" height="18"><path d="M4 5h16v11H9l-5 4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="9" cy="10.5" r="1.2" fill="currentColor"/><circle cx="12.5" cy="10.5" r="1.2" fill="currentColor"/><circle cx="16" cy="10.5" r="1.2" fill="currentColor"/></svg><span>Contact<small>CONTACT</small></span></a></div></div>
 
@@ -232,7 +232,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offse
   <div class="mx"><h3>Expected visitors</h3><p class="mxn">120K<small></small></p><p class="mxs">Festival visitor target</p></div>
   <a class="qr" href="https://kvibefesta.com" target="_blank" rel="noopener"><div id="qrc"></div><b>kvibefesta.com ↗</b></a>
 </div>
-<div class="ft">BANGKOK · CLOUD 11 · K-CULTURE &amp; BUSINESS</div>
+<p class="vcb" id="vc" hidden>👀 <b id="vn">0</b> people have visited so far</p><div class="ft">BANGKOK · CLOUD 11 · K-CULTURE &amp; BUSINESS</div>
 </main>
 
 <style>
@@ -507,7 +507,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offse
 
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 .lnr{display:flex;justify-content:flex-end;padding:10px 16px 0}
-.top{padding-top:8px!important;gap:10px}
+.top{padding-top:6px!important;gap:10px}
 .tr{display:flex;align-items:center}
 .chip{white-space:nowrap;display:inline-flex;align-items:center;gap:5px;line-height:1}
 .chip[hidden]{display:none}
@@ -516,6 +516,10 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 .sub p{flex:1;min-width:0;font-size:15.5px!important}
 .tl small{padding-right:28px;line-height:1.3}
 .tl b{font-size:clamp(26px,8.6vw,34px)}
+
+.vcb{margin:0;background:var(--cream);color:var(--dark);text-align:center;font-size:13px;font-weight:700;padding:0 16px 14px}
+.vcb[hidden]{display:none}
+.vcb b{font:400 17px Anton,sans-serif;color:#E1081E;margin:0 2px}
 </style>
 <div class="sh" id="sh" role="dialog" aria-modal="true"><div class="pn" id="pn"></div></div>
 <div class="toast" id="toast">Copied</div>
@@ -633,9 +637,9 @@ const tap=document.createElement('div');tap.className='tap off';tap.textContent=
  const go=()=>{if(!playing)play();tap.classList.add('off');['pointerdown','keydown','touchstart'].forEach(ev=>document.removeEventListener(ev,go,true))};
  ['pointerdown','keydown','touchstart'].forEach(ev=>document.addEventListener(ev,go,true));})();
 
-(async()=>{let U;const vc=document.getElementById('vc'),vn=document.getElementById('vn');let seen=false;try{seen=sessionStorage.getItem('kvf_seen_en')==='1'}catch(e){}
+(async()=>{let U;const vc=document.getElementById('vc'),vn=document.getElementById('vn');let seen=false;const ADM=/[?&]admin/.test(location.search);try{seen=sessionStorage.getItem('kvf_seen_en')==='1'}catch(e){}if(ADM)seen=true;
  try{const r=await fetch('https://abacus.jasoncameron.dev/'+(seen?'get':'hit')+'/'+(U='kvibefesta2027/visits_en'));if(!r.ok)return;const j=await r.json();let n=j.value||0;const me=U.split('/')[1];await Promise.all(['visits','visits_en','visits_th','visits_vi'].filter(k=>k!==me).map(async k=>{try{const q=await fetch('https://abacus.jasoncameron.dev/get/kvibefesta2027/'+k);if(q.ok){const z=await q.json();n+=z.value||0}}catch(e){}}));try{sessionStorage.setItem('kvf_seen_en','1')}catch(e){}
- vc.hidden=false;let c=Math.max(0,n-40),t0=performance.now();(function tick(t){const p=Math.min(1,(t-t0)/1200);vn.textContent=Math.round(c+(n-c)*p).toLocaleString('ko-KR');if(p<1)requestAnimationFrame(tick)})(t0)}catch(e){}})();
+ if(!(n>=1000||ADM))return;vc.hidden=false;let c=Math.max(0,n-40),t0=performance.now();(function tick(t){const p=Math.min(1,(t-t0)/1200);vn.textContent=Math.round(c+(n-c)*p).toLocaleString('ko-KR');if(p<1)requestAnimationFrame(tick)})(t0)}catch(e){}})();
 try{new QRCode(document.getElementById('qrc'),{text:'https://kvibefesta.com',width:160,height:160,colorDark:'#1B1414',colorLight:'#ffffff'})}catch(e){}
 }
 
