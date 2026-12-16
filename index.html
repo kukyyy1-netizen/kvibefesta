@@ -621,8 +621,8 @@ const tap=document.createElement('div');tap.className='tap off';tap.textContent=
  const go=()=>{if(!playing)play();tap.classList.add('off');['pointerdown','keydown','touchstart'].forEach(ev=>document.removeEventListener(ev,go,true))};
  ['pointerdown','keydown','touchstart'].forEach(ev=>document.addEventListener(ev,go,true));})();
 
-(async()=>{const vc=document.getElementById('vc'),vn=document.getElementById('vn');let seen=false;try{seen=sessionStorage.getItem('kvf_seen')==='1'}catch(e){}
- try{const r=await fetch('https://abacus.jasoncameron.dev/'+(seen?'get':'hit')+'/kvibefesta2027/visits');if(!r.ok)return;const j=await r.json();const n=j.value||0;try{sessionStorage.setItem('kvf_seen','1')}catch(e){}
+(async()=>{let U;const vc=document.getElementById('vc'),vn=document.getElementById('vn');let seen=false;try{seen=sessionStorage.getItem('kvf_seen')==='1'}catch(e){}
+ try{const r=await fetch('https://abacus.jasoncameron.dev/'+(seen?'get':'hit')+'/'+(U='kvibefesta2027/visits'));if(!r.ok)return;const j=await r.json();let n=j.value||0;const me=U.split('/')[1];await Promise.all(['visits','visits_en','visits_th','visits_vi'].filter(k=>k!==me).map(async k=>{try{const q=await fetch('https://abacus.jasoncameron.dev/get/kvibefesta2027/'+k);if(q.ok){const z=await q.json();n+=z.value||0}}catch(e){}}));try{sessionStorage.setItem('kvf_seen','1')}catch(e){}
  vc.hidden=false;let c=Math.max(0,n-40),t0=performance.now();(function tick(t){const p=Math.min(1,(t-t0)/1200);vn.textContent=Math.round(c+(n-c)*p).toLocaleString('ko-KR');if(p<1)requestAnimationFrame(tick)})(t0)}catch(e){}})();
 try{new QRCode(document.getElementById('qrc'),{text:'https://kvibefesta.com',width:160,height:160,colorDark:'#1B1414',colorLight:'#ffffff'})}catch(e){}
 }
