@@ -527,6 +527,12 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 .vct[hidden]{display:none}
 .vct b{font:400 13px/1 Anton,sans-serif;color:#F2C46B;letter-spacing:.5px}
 .lng{height:28px;box-sizing:border-box;align-items:center}
+
+.bxe{margin:4px 0 14px;display:grid;gap:10px}
+.bxe figure{margin:0;border-radius:14px;overflow:hidden;background:#fff;box-shadow:0 6px 16px rgba(0,0,0,.1)}
+.bxe img{display:block;width:100%;height:auto}
+.bxe figcaption{padding:9px 12px;font-weight:800;font-size:13px;color:#1B1414}
+.bxe .nt{margin:0}
 </style>
 <div class="sh" id="sh" role="dialog" aria-modal="true"><div class="pn" id="pn"></div></div>
 <div class="toast" id="toast">복사했어요</div>
@@ -592,7 +598,7 @@ const V={
   <div class="ab-pt">${['Cloud 11 (MQDC)','국제휴머니티총연맹','(사)국제미용건강총연합회','리셋랩스 (RESET LABS)','True OTT','태국 수린주정부'].map(x=>`<span>${x}</span>`).join('')}</div>
   <p class="nt">PIKI THAI CO., LTD. · 대표 박주현 · thailandpiki@gmail.com</p>`],
  prog:['5개 메인 프로그램','<p class="jl">2월 25일 – 28일 · 방콕 Cloud 11</p>'+P.map((p,i)=>`<div class="pg2${i===0?' hero2 hoa':''}"${i===0?' data-open="ho" role="button" tabindex="0"':''} style="background-image:url(${p[0]})"><div class="pgt"><span class="pgn">0${i+1}</span>${p[4]?`<span class="pgb">${p[4]}</span>`:''}</div><div class="pgx"><span class="pgd">${p[1]}</span><b>${p[2]}</b><span class="pgs">${p[3]}</span>${i===0?'<span class="hocta">👆 여기를 눌러 참가 신청하기 →</span>':''}</div></div>`).join('')+'<p class="nt">※ 사진은 행사 이미지입니다. 현지 사정에 따라 일정 · 장소 · 출연진은 바뀔 수 있습니다.</p>'],
- join:['후원 · 부스 안내','<p class="jh">보여주고, 체험시키고,<br><em>그 자리에서 파십시오.</em></p><p class="jl">3일 행사 기준 · 6개 등급</p><div class="tg">'+T.map((t,i)=>`<div class="tc ${t.c}${i<3?' lgc':''}"><div class="th"><span class="te">${t.e}</span>${t.neg?'<span class="ng">협의 가능</span>':''}</div><b class="tn">${t.t}</b><div class="tp"><em>${t.p}</em>${t.u}</div><span class="tq">${t.n} 모집</span><ul>${t.b.map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('')+'</div>'+
+ join:['후원 · 부스 안내','<p class="jh">보여주고, 체험시키고,<br><em>그 자리에서 파십시오.</em></p><h3 class="pt-h">부스 예시</h3><div class="bxe"><figure><img src="bt_beauty.jpg" alt="K-뷰티 & 웰니스 존 예시 · 리셋랩스" loading="lazy"><figcaption>K-뷰티 & 웰니스 존 예시 · 리셋랩스</figcaption></figure><figure><img src="bt_hall.jpg" alt="방콕 박람회 부스 설치 예시" loading="lazy"><figcaption>방콕 박람회 부스 설치 예시</figcaption></figure><p class="nt">※ 이해를 돕기 위한 예시 이미지입니다.</p></div><p class="jl">3일 행사 기준 · 6개 등급</p><div class="tg">'+T.map((t,i)=>`<div class="tc ${t.c}${i<3?' lgc':''}"><div class="th"><span class="te">${t.e}</span>${t.neg?'<span class="ng">협의 가능</span>':''}</div><b class="tn">${t.t}</b><div class="tp"><em>${t.p}</em>${t.u}</div><span class="tq">${t.n} 모집</span><ul>${t.b.map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('')+'</div>'+
   '<div class="ps"><span class="pse">K-VIBE PASS</span><b>로고가 아니라 행동을 삽니다</b><p>QR 하나로 쓰는 디지털 패스 — 몇 명이 무엇을 했는지 숫자로 받습니다.</p><div class="pc2"><span>브랜드 미션</span><span>부스 포인트 2배</span><span>상담 예약</span><span>쿠폰 미션</span><span>결과 보고서</span></div></div><h3 class="pt-h">주최 · 주관 파트너 <small>PARTNERS</small></h3><div class="pt-g"><div class="pt-c"><div class="pl"><img src="lg_piki.png" alt="PIKI THAI"></div><span>PIKI THAI</span></div><div class="pt-c"><div class="pl"><img src="lg_ihu.png" alt="국제휴머니티연맹"></div><span>국제휴머니티연맹</span></div><div class="pt-c"><div class="pl"><img src="lg_ibhgu.png" alt="(사)국제미용건강총연합회"></div><span>국제미용건강총연합회</span></div><div class="pt-c"><div class="pl"><img src="lg_reset.png" alt="RESET LABS"></div><span>리셋랩스</span></div></div><p class="nt">※ 부가세 별도. 모집 수와 혜택은 (안)이며 협의로 조정할 수 있습니다.</p>'],
   
  venue:['행사장 · Cloud 11 방콕','<p class="jl">방콕의 새 랜드마크 · 실내와 야외 3개 공간</p>'+[['v_hall.jpg','CLOUD 11 HALL','메인 홀','3,200','명 · 스탠딩',['K-POP 공연','제39회 국제휴먼올림픽 태국 챔피언십','전시']],['v_sky.jpg','SKYPARK','스카이파크 (야외)','5,000','명 수용',['야외 행사','부스']],['v_box.jpg','OPEN BOX','오픈박스','500','석',['세미나','기업 서밋','DJ 쇼']]].map(v=>`<div class="vn2"><div class="vp" style="background-image:url(${v[0]})"><span class="ve">${v[1]}</span><div class="vcap"><em>${v[3]}</em><small>${v[4]}</small></div></div><div class="vb"><b>${v[2]}</b><div>${v[5].map(x=>`<span>${x}</span>`).join('')}</div></div></div>`).join('')],
