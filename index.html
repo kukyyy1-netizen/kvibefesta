@@ -35,6 +35,12 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offse
 
 <style>
 .top{display:flex;justify-content:space-between;align-items:center;padding:14px 16px 0}
+.ed{display:inline-flex;align-items:center;gap:8px;background:linear-gradient(135deg,#FFF1C2,#F2C46B 55%,#C9922F);color:#1B1414;border:2px solid #1B1414;border-radius:14px;padding:5px 12px 5px 10px;box-shadow:3px 3px 0 #1B1414,0 0 18px rgba(255,233,168,.55);animation:edp 2.4s ease-in-out infinite;position:relative;overflow:hidden}
+.ed::after{content:'';position:absolute;inset:0;background:linear-gradient(110deg,transparent 35%,rgba(255,255,255,.7) 50%,transparent 65%);background-size:250% 100%;animation:sh2 3s ease-in-out infinite}
+.ed b{font:900 22px/1 'Noto Sans KR',sans-serif;letter-spacing:-.5px}
+.ed span{font:400 11px/1.15 Anton,'Noto Sans KR',sans-serif;letter-spacing:1px;border-left:2px solid #1B1414;padding-left:8px}
+@keyframes edp{0%,100%{transform:rotate(-2deg) scale(1)}50%{transform:rotate(-2deg) scale(1.05)}}
+@keyframes sh2{0%{background-position:150% 0}60%,100%{background-position:-60% 0}}
 .chip{background:rgba(0,0,0,.18);border:1px solid rgba(255,255,255,.25);border-radius:10px;padding:6px 10px;font-size:13px;font-weight:700}
 .chip b{font-family:Anton,sans-serif;font-weight:400;font-size:15px;color:var(--gold);margin-right:3px}
 .ttl{padding:6px 14px 0}
@@ -51,7 +57,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offse
 .sb2{display:grid;gap:8px}
 .sbtn{text-align:center;background:var(--cream);color:var(--dark);border:2px solid var(--dark);border-radius:10px;padding:10px 12px;font-weight:900;font-size:14px;cursor:pointer;box-shadow:3px 3px 0 var(--dark);white-space:nowrap;text-decoration:none}
 </style>
-<div class="top"><span class="chip">제3회 · 방콕</span><span class="chip" id="vc" hidden>조회수 <b id="vn">0</b></span></div>
+<div class="top"><span class="ed"><b>제3회</b><span>BANGKOK<br>방콕</span></span><span class="chip" id="vc" hidden>조회수 <b id="vn">0</b></span></div>
 <div class="ttl"><h1 class="big" aria-label="K-VIBE">K-VIBE</h1><p class="big2"><span>FESTA 2027</span></p><div id="spk" aria-hidden="true"></div></div>
 <div class="sub"><p>보여주고, 체험시키고,<br>그 자리에서 파십시오.</p><div class="sb2"><a class="sbtn" href="#" data-open="install">휴대폰에 설치</a><a class="sbtn" href="#" data-open="contact">문의하기</a></div></div>
 
