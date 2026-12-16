@@ -257,6 +257,22 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offse
 .gd{background:linear-gradient(135deg,#FFF1C2,#F2C46B 55%,#C9922F)}
 .sv{background:linear-gradient(135deg,#F7F7F7,#D9DCE1 60%,#B9BEC6)}
 .bz{background:linear-gradient(135deg,#F6D9BC,#D9965C 60%,#A9672F)}
+
+.wg{display:grid;gap:10px}
+.wc{position:relative;display:grid;grid-template-columns:54px 1fr;gap:12px;align-items:center;border-radius:16px;padding:14px;overflow:hidden;color:#fff;box-shadow:0 6px 16px rgba(0,0,0,.14)}
+.wc::after{content:'';position:absolute;right:-30px;top:-30px;width:110px;height:110px;border-radius:50%;background:rgba(255,255,255,.12)}
+.w1{background:linear-gradient(135deg,#E1081E,#8E0620)}
+.w2{background:linear-gradient(135deg,#1A2A72,#0B1440)}
+.w3{background:linear-gradient(135deg,#2B2020,#0D0B0B)}
+.w4{background:linear-gradient(135deg,#F2C46B,#C9922F);color:#1B1414}
+.wi2{width:54px;height:54px;border-radius:14px;background:rgba(255,255,255,.16);display:grid;place-items:center;color:#F2C46B}
+.w4 .wi2{background:rgba(27,20,20,.12);color:#1B1414}
+.wn{display:block;font:400 12px Anton,sans-serif;letter-spacing:1.5px;opacity:.75}
+.wt b{display:block;font-size:19px;font-weight:900;margin:1px 0 2px}
+.wd{font-size:13.5px;line-height:1.45;opacity:.9}
+.wb{margin-top:12px;display:flex;align-items:baseline;gap:10px;background:#fff;border-radius:14px;padding:12px 16px;border:2px dashed #E1081E}
+.wb b{font:400 34px Anton,'Noto Sans KR',sans-serif;color:#E1081E}.wb span{font-size:13.5px;font-weight:700;color:#444}
+
 .ps{margin-top:14px;background:#1B1414;color:#fff;border-radius:16px;padding:16px}
 .pse{font:400 13px Anton,sans-serif;letter-spacing:2px;color:#F2C46B}
 .ps b{display:block;font-size:18px;margin:2px 0 4px}
@@ -304,7 +320,7 @@ const V={
   '<div class="ps"><span class="pse">K-VIBE PASS</span><b>로고가 아니라 행동을 삽니다</b><p>QR 하나로 쓰는 디지털 패스 — 몇 명이 무엇을 했는지 숫자로 받습니다.</p><div class="pc2"><span>브랜드 미션</span><span>부스 포인트 2배</span><span>상담 예약</span><span>쿠폰 미션</span><span>결과 보고서</span></div></div><p class="nt">※ 부가세 별도. 모집 수와 혜택은 (안)이며 협의로 조정할 수 있습니다.</p>'],
   
  venue:['행사장 · Cloud 11 방콕',[['v_hall.jpg','Cloud 11 Hall','3,200명 (스탠딩) · 공연 · 휴먼올림픽 · 전시'],['v_sky.jpg','스카이파크 (야외)','5,000명 · 야외 행사 · 부스'],['v_box.jpg','오픈박스','500석 · 세미나 · 기업 서밋 · DJ 쇼']].map(v=>`<div class="vc"><div style="background-image:url(${v[0]})"></div><p><b>${v[1]}</b>${v[2]}</p></div>`).join('')],
- why:['후원사가 얻는 4가지',[['현장 판매','부스와 인플루언서 라이브커머스로 행사 3일 동안 바로 판매'],['인플루언서 홍보','한 · 태 · 베 인플루언서와 숏폼으로 행사 전부터 알림'],['태국 진출 상담','현지 유통사 연결, FDA 등록 · 통관 상담, 기업 서밋 1:1 미팅'],['프로그램 네이밍','휴먼올림픽 · K-POP 콘서트 등 인기 프로그램에 브랜드 이름']].map(w=>`<div class="wy"><b>${w[0]}</b><span>${w[1]}</span></div>`).join('')+'<p class="nt">※ 예상 방문 12만 명 · 후원 66개사는 목표 · 모집 계획 (안)입니다.</p>'],
+ why:['후원사가 얻는 4가지','<p class="jl">로고만 거는 후원이 아니라, 매출과 고객을 가져가는 축제</p><div class="wg"><div class="wc w1"><div class="wi2"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M4 6h3l3 12h10l2-8H8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="11" cy="21" r="1.6" fill="currentColor"/><circle cx="19" cy="21" r="1.6" fill="currentColor"/></svg></div><div class="wt"><span class="wn">01 · SELL</span><b>현장 판매</b><span class="wd">행사 3일 동안 부스와 라이브커머스로 바로 팔아요</span></div></div><div class="wc w2"><div class="wi2"><svg viewBox="0 0 24 24" width="26" height="26"><rect x="3" y="6" width="13" height="12" rx="2.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M16 10l5-3v10l-5-3z" fill="currentColor"/><circle cx="7.5" cy="9.5" r="1.4" fill="currentColor"/></svg></div><div class="wt"><span class="wn">02 · BUZZ</span><b>인플루언서 홍보</b><span class="wd">한 · 태 · 베 인플루언서 숏폼으로 행사 전부터 알려요</span></div></div><div class="wc w3"><div class="wi2"><svg viewBox="0 0 24 24" width="26" height="26"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18" fill="none" stroke="currentColor" stroke-width="2"/></svg></div><div class="wt"><span class="wn">03 · EXPAND</span><b>태국 진출 상담</b><span class="wd">현지 유통사 연결 · FDA 등록 · 통관 상담 · 1:1 비즈니스 미팅</span></div></div><div class="wc w4"><div class="wi2"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M3 12V4h8l10 10-8 8z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><circle cx="7.5" cy="8.5" r="1.8" fill="currentColor"/></svg></div><div class="wt"><span class="wn">04 · NAME</span><b>프로그램 네이밍</b><span class="wd">휴먼올림픽 · K-POP 콘서트 등 인기 프로그램에 브랜드 이름</span></div></div></div><div class="wb"><b>12만 명</b><span>축제 기간 예상 방문객 (목표)</span></div>'],
  install:['휴대폰에 설치하기',`<div class="wy"><b>아이폰 (사파리)</b><span>1. 이 페이지를 사파리로 열어요.<br>2. 아래쪽 가운데 <strong>공유 버튼(□↑)</strong>을 눌러요.<br>3. <strong>홈 화면에 추가</strong>를 누르고 오른쪽 위 <strong>추가</strong>를 눌러요.</span></div>
   <div class="wy"><b>안드로이드 (크롬 · 삼성 인터넷)</b><span>1. 이 페이지를 크롬으로 열어요.<br>2. 오른쪽 위 <strong>점 3개(⋮)</strong>를 눌러요.<br>3. <strong>홈 화면에 추가</strong> → <strong>추가</strong>를 눌러요.</span></div>
   <div class="wy"><b>카카오톡에서 열었다면</b><span>오른쪽 아래 <strong>점 3개(⋮)</strong> → <strong>다른 브라우저로 열기</strong>를 누른 뒤 위 순서대로 하세요.</span></div>
